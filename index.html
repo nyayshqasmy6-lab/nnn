@@ -1,0 +1,216 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PIANOT | فروشگاه تخصصی موسیقی</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+
+  <header class="header" id="header">
+    <a href="#" class="logo">PIANOT<span>.</span></a>
+
+    <nav class="nav" id="nav">
+      <a href="#home">خانه</a>
+      <a href="#collection">نت‌های موسیقی</a>
+      <a href="#about">درباره ما</a>
+      <a href="#contact">ارتباط با ما</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="icon-btn" id="searchBtn" aria-label="جستجو">⌕</button>
+      <button class="icon-btn" id="cartBtn" aria-label="سبد خرید">
+        ♧ <span id="cartCount">0</span>
+      </button>
+      <button class="menu-btn" id="menuBtn" aria-label="باز کردن منو">☰</button>
+    </div>
+  </header>
+
+  <div class="search-box" id="searchBox">
+    <input type="text" id="searchInput" placeholder="نام قطعه یا آهنگ را جستجو کن...">
+    <button id="closeSearch">×</button>
+  </div>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <span class="eyebrow">THE ART OF MUSIC</span>
+        <h1>موسیقی را<br><span>احساس کن.</span></h1>
+        <p>
+          دنیایی از نت‌های موسیقی، قطعات ماندگار و
+          زیبایی بی‌پایان ملودی‌ها.
+        </p>
+        <a href="#collection" class="main-btn">مشاهده مجموعه <span>←</span></a>
+      </div>
+
+      <div class="hero-image">
+        <div class="hero-circle"></div>
+        <div class="hero-label">PIANOT<br><small>Music Collection</small></div>
+        <div class="music-symbol">𝄞</div>
+      </div>
+    </section>
+
+    <section class="intro" id="about">
+      <span class="section-tag">OUR COLLECTION</span>
+      <h2>هر نت، یک داستان</h2>
+      <p>مجموعه‌ای منتخب از نت‌های پیانو برای عاشقان موسیقی.</p>
+    </section>
+
+    <section class="featured">
+      <div class="featured-heading">
+        <div>
+          <span class="section-tag">EDITOR'S CHOICE</span>
+          <h2>منتخب‌های ما</h2>
+        </div>
+        <div class="slider-controls">
+          <button id="slidePrev">→</button>
+          <button id="slideNext">←</button>
+        </div>
+      </div>
+
+      <div class="slider" id="slider">
+        <article class="slide-card">
+          <div class="slide-art art-one">♫</div>
+          <span>CLASSICAL</span>
+          <h3>آثار کلاسیک پیانو</h3>
+        </article>
+        <article class="slide-card">
+          <div class="slide-art art-two">𝄞</div>
+          <span>ROMANTIC</span>
+          <h3>ملودی‌های عاشقانه</h3>
+        </article>
+        <article class="slide-card">
+          <div class="slide-art art-three">♪</div>
+          <span>MODERN</span>
+          <h3>موسیقی مدرن</h3>
+        </article>
+      </div>
+    </section>
+
+    <section class="collection" id="collection">
+      <div class="collection-heading">
+        <div>
+          <span class="section-tag">DISCOVER MUSIC</span>
+          <h2>فروشگاه نت موسیقی</h2>
+        </div>
+        <p>قطعه‌ی مورد علاقه‌ات را پیدا کن.</p>
+      </div>
+
+      <div class="products" id="products">
+
+        <article class="product-card" data-name="ماهتاب">
+          <button class="favorite-btn" aria-label="علاقه‌مندی">♡</button>
+          <div class="product-cover cover-one">
+            <span>PIANOT</span>
+            <strong>MOONLIGHT</strong>
+            <small>PIANO SHEET MUSIC</small>
+            <div class="cover-note">☾</div>
+          </div>
+          <div class="product-info">
+            <span>نت پیانو</span>
+            <h3>موسیقی مهتاب</h3>
+            <div class="product-bottom">
+              <strong>۱۸۰,۰۰۰ تومان</strong>
+              <button class="add-cart" data-name="موسیقی مهتاب" data-price="180000">+</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-name="باران">
+          <button class="favorite-btn" aria-label="علاقه‌مندی">♡</button>
+          <div class="product-cover cover-two">
+            <span>PIANOT</span>
+            <strong>RAINY DAY</strong>
+            <small>PIANO SHEET MUSIC</small>
+            <div class="cover-note">☂</div>
+          </div>
+          <div class="product-info">
+            <span>نت پیانو</span>
+            <h3>روز بارانی</h3>
+            <div class="product-bottom">
+              <strong>۱۵۰,۰۰۰ تومان</strong>
+              <button class="add-cart" data-name="روز بارانی" data-price="150000">+</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-name="رویای طلایی">
+          <button class="favorite-btn" aria-label="علاقه‌مندی">♡</button>
+          <div class="product-cover cover-three">
+            <span>PIANOT</span>
+            <strong>GOLDEN DREAM</strong>
+            <small>PIANO SHEET MUSIC</small>
+            <div class="cover-note">✧</div>
+          </div>
+          <div class="product-info">
+            <span>نت پیانو</span>
+            <h3>رویای طلایی</h3>
+            <div class="product-bottom">
+              <strong>۲۲۰,۰۰۰ تومان</strong>
+              <button class="add-cart" data-name="رویای طلایی" data-price="220000">+</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-name="شب آرام">
+          <button class="favorite-btn" aria-label="علاقه‌مندی">♡</button>
+          <div class="product-cover cover-four">
+            <span>PIANOT</span>
+            <strong>QUIET NIGHT</strong>
+            <small>PIANO SHEET MUSIC</small>
+            <div class="cover-note">☽</div>
+          </div>
+          <div class="product-info">
+            <span>نت پیانو</span>
+            <h3>شب آرام</h3>
+            <div class="product-bottom">
+              <strong>۱۹۰,۰۰۰ تومان</strong>
+              <button class="add-cart" data-name="شب آرام" data-price="190000">+</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="no-result" id="noResult">محصولی پیدا نشد.</p>
+    </section>
+
+    <section class="quote">
+      <span>“</span>
+      <h2>Where words fail,<br>music speaks.</h2>
+      <p>جایی که کلمات ناتوان‌اند، موسیقی سخن می‌گوید.</p>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <a href="#" class="logo">PIANOT<span>.</span></a>
+    <p>برای کسانی که موسیقی را زندگی می‌کنند.</p>
+    <small>© 2026 PIANOT — All rights reserved.</small>
+  </footer>
+
+  <div class="overlay" id="overlay"></div>
+
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="drawer-heading">
+      <h3>سبد خرید من</h3>
+      <button id="closeCart">×</button>
+    </div>
+    <div id="cartItems" class="cart-items">
+      <p class="empty-cart">سبد خریدت هنوز خالیه.</p>
+    </div>
+    <div class="cart-total">
+      <span>مجموع پرداخت:</span>
+      <strong id="cartTotal">۰ تومان</strong>
+    </div>
+    <button class="checkout-btn">ادامه خرید</button>
+  </aside>
+
+  <script src="./index.js"></script>
+</body>
+</html>
